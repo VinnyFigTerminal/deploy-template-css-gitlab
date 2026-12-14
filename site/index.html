@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração de um deploy de site estático com Docker e GitLab CI/CD.">
+  <title>Do commit à nuvem</title>
+  <link rel="stylesheet" href="w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+  <header class="topbar">
+    <nav class="wrap w3-bar" aria-label="Navegação principal">
+      <a class="w3-bar-item brand" href="#inicio">Deploy CSS</a>
+      <a class="w3-bar-item w3-right nav-link" href="#pipeline">O pipeline</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="stack">Docker · GitLab CI/CD · Nginx</p>
+        <h1>Do commit<br> à nuvem<span>.</span></h1>
+        <p class="intro">Um site estático empacotado em uma imagem Docker e publicado por um GitLab Runner.</p>
+        <a class="w3-button action" href="#pipeline">Ver como funciona <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="process wrap" id="pipeline" aria-labelledby="pipeline-title">
+      <h2 id="pipeline-title">O pipeline</h2>
+      <div class="w3-row-padding steps">
+        <div class="w3-col m4">
+          <article>
+            <h3>Build</h3>
+            <p>O Runner cria a imagem Docker com o site e o servidor Nginx.</p>
+          </article>
+        </div>
+        <div class="w3-col m4">
+          <article>
+            <h3>Registry</h3>
+            <p>A imagem é publicada no GitLab Container Registry com uma tag por execução.</p>
+          </article>
+        </div>
+        <div class="w3-col m4">
+          <article>
+            <h3>Deploy</h3>
+            <p>O Docker Compose inicia o contêiner na nuvem e aguarda a verificação HTTP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    Design adaptado do <a href="https://www.w3schools.com/w3css/tryw3css_templates_startup.htm">template Startup do W3.CSS</a>.
+  </footer>
+</body>
+</html>

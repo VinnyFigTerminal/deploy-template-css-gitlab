@@ -1,0 +1,6 @@
+services:
+  site:
+    image: "${SITE_IMAGE:?Defina SITE_IMAGE}"
+    restart: unless-stopped
+    ports:
+      - "${SITE_PORT:-8080}:80"
